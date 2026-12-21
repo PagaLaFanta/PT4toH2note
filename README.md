@@ -30,6 +30,7 @@ reference hands come out identical** (see [Verification](#verification)).
 - [Building the .exe](#building-the-exe)
 - [Notes for AI agents and contributors](#notes-for-ai-agents-and-contributors)
 - [Limitations](#limitations)
+- [License](#license)
 
 ---
 
@@ -456,6 +457,11 @@ python build.py                     # -> dist\PT4toH2note.exe
 - iPoker **tournament** hands only. Cash-game hands are skipped and counted in a warning.
 - Hold'em and Omaha game types as listed above.
 - The CLI reads export folders only, and its own messages are in Spanish.
+
+## License
+
+[MIT](LICENSE): you may use, copy, modify and redistribute this code, including
+in your own projects, as long as you keep the copyright and license notice.
 
 ---
 
