@@ -1,0 +1,10 @@
+__pycache__/
+build/
+dist/
+*.spec
+
+# Hand histories are personal data: never commit them
+Ipoker procesado por PT4/
+Ipoker sin procesar/
+Convertidas para H2N/
+build.log

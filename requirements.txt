@@ -1,0 +1,4 @@
+# Runtime (Python 3.11 tested, Windows)
+psycopg2-binary>=2.9   # read hands straight from the PT4 PostgreSQL database
+Pillow>=10             # window icon and language flags (optional: without it the flags show "ES"/"EN")
+# Build only:  python -m pip install pyinstaller   (see build.py)
